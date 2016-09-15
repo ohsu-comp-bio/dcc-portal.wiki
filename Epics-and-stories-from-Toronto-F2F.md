@@ -82,4 +82,5 @@
 * As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.
 
 
+![image](https://cloud.githubusercontent.com/assets/47808/18569076/4d6c47a0-7b55-11e6-9392-d56540ff8480.png)
 
