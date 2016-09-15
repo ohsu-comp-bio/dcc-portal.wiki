@@ -1,0 +1,85 @@
+# DMS ICGC/DCC
+
+## EPICS
+
+
+### Demo
+
+* As a CCC/OHSU stakeholder, in order to get buyin from external stakeholders and level of effort to implement and support, I need to demo the portal, with OHSU data to OHSU and Intel stakeholders.
+
+
+### Pipeline
+
+* As a CCC informatician, in order to integrate my project's data, I need to be able to run the DCC ETL pipeline.
+
+* As an OHSU stakeholder, in order to see the utility of CCC, I need to be able to interact (query, view and submit workflows) with the BAML data
+
+* As an OHSU stakeholder, in order to see the utility of CCC, I need to be able to interact (query, view and submit workflows) with the Pancreatic study (Boutrous) all the cancer types in CGD.
+
+### Branding
+
+* As a CCC informatician, in order to support my internal customers, I need to be able to change logos, text and links from my instance.
+
+### Security
+
+* As a CCC security administrator, in order to protect my project's data, I need to be specify what users have access to the data.
+
+
+### Workflows
+
+* As a CCC informatician, in order to start a workflow, I need to be able to read donor,sample, specimen and resource(file) information.
+* As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.
+
+
+### Federation
+
+* As a CCC researcher, in order to achieve research goals, I need to see projects located in different sites.
+
+
+## STORIES
+
+### Pipeline
+
+* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML individuals to DCC donors in the expected file format (tsv)
+
+* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML samples to DCC samples/specimens in the expected file format (tsv)
+
+* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML VCF files to DCC SSM in the expected file format (SSM)
+
+* As a OHSU informatician, in order to create a release, I need a working instance of the dcc_release pipeline.
+
+* As a CCC technical stakeholder, in order align architecture(s), I need to evaluate the impact of the dcc_release pipeline.
+
+* As a CCC devops engineer, in order automate deployments, I need to evaluate the impact of the dcc_cm ansible tools.
+
+* As a CCC requirements engineer, in order to support future projects, I need to evaluate the impact of the dcc_import portal.
+
+* As a CCC technical stakeholder, in order align architecture(s), I need to evaluate the impact of the dcc_import portal.
+
+
+### Security
+
+* _Context: As discussed in Toronto, assumption is that we will proxy the [portal's API endpoints](http://docs.icgc.org/portal/api-endpoints/) as opposed to the as-is solution which proxies Elasticsearch_
+
+* As a CCC security developer, in order to decide on design and implementation, I need a detailed specification of what API endpoints need authorization, filtering and redaction.
+
+* As a CCC security developer, in order to start implementation, I need review and signoff from the intel AA team.
+
+* As a CCC security developer, in order deploy my implementation, I need to ensure that my solution can be deployed and configured with the dcc-portal.
+
+### Federation
+
+* _Context: assumptions inherit from Security_
+
+* As a CCC integration developer, in order to decide on design and implementation, I need a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.
+
+ 
+
+### Workflows
+
+* As a CCC informatician, in order to start a workflow, I need to be able to read donor,sample, specimen and resource(file) information.
+
+* As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.
+
+
+
