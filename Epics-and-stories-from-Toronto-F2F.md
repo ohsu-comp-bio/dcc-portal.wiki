@@ -116,6 +116,7 @@ Aggregated data types (still open)
 
 # Notes
 
+## Whiteboard
 ![image](https://cloud.githubusercontent.com/assets/47808/18569076/4d6c47a0-7b55-11e6-9392-d56540ff8480.png)
 
 ![image](https://cloud.githubusercontent.com/assets/47808/18569125/95214d2a-7b55-11e6-95b9-95d1ed94844e.png)
@@ -123,3 +124,8 @@ Aggregated data types (still open)
 ![image](https://cloud.githubusercontent.com/assets/47808/18569174/e38bf9ec-7b55-11e6-818c-215e16be27b0.png)
 
  
+## Site Level Flow
+![image](https://cloud.githubusercontent.com/assets/47808/18569640/bcddf874-7b58-11e6-871c-eba07327231e.png)
+
+## Federated Flow
+![image](https://cloud.githubusercontent.com/assets/47808/18569645/c4e9e7da-7b58-11e6-87b4-6a8de25c8529.png)
