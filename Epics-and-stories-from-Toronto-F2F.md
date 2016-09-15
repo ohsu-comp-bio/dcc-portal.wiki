@@ -16,6 +16,8 @@
 
 * As an OHSU stakeholder, in order to see the utility of CCC, I need to be able to interact (query, view and submit workflows) with the Pancreatic study (Boutrous) all the cancer types in CGD.
 
+
+
 ### Branding
 
 * As a CCC informatician, in order to support my internal customers, I need to be able to change logos, text and links from my instance.
@@ -56,6 +58,18 @@
 
 * As a CCC technical stakeholder, in order align architecture(s), I need to evaluate the impact of the dcc_import portal.
 
+```
+Initial source data transform (BAML tsv)
+Deploy, configure, and setup dcc-import
+Run minimal spark pipeline
+Integrate with CCC rack infratstructure
+Share pipeline infrastructure?
+Required resources?
+Reconcile and update dcc-cm for deployments
+How to combine “release” with new data?
+How to add new studies without starting over?
+```
+
 
 ### Security
 
@@ -67,12 +81,29 @@
 
 * As a CCC security developer, in order deploy my implementation, I need to ensure that my solution can be deployed and configured with the dcc-portal.
 
+```
+Resolve any UX issues with filter injection (Project Codes)
+Integrate existing DMA Auth code from DMS PR
+Verify portal API works with Intel AC system
+```
+
+
+
 ### Federation
 
 * _Context: assumptions inherit from Security_
 
 * As a CCC integration developer, in order to decide on design and implementation, I need a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.
 
+
+```
+
+Update CF’s GA4GH based proxy / relay
+Update CF’s GA4GH response re-construction
+Data combination / Append
+Aggregated data types (still open)
+
+```
  
 
 ### Workflows
