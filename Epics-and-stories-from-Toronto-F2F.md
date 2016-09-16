@@ -109,11 +109,10 @@ Aggregated data types (still open)
 
 ### Workflows
 
-* As a CCC informatician, in order to start a workflow, I need to be able to read donor,sample, specimen and resource(file) information.
-
-* As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.
-
-
+|As a…|in order to…|I need …|
+|---  |---         |---     |
+|CCC informatician|*start a workflow*|to be able to read donor,sample, specimen and resource(file) information.|
+|| contribute new files created by a workflow|to be able to write resource meta information and associate it with donor/sample/specimen.|
 
 # Notes
 
