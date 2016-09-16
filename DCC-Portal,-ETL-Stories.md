@@ -21,11 +21,11 @@
 ## Federation
 |As a…|in order to…|I need …|
 |---  |---         |---     |
-|integration developer|decide on design and implementation|a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.|
-|researcher|achieve research goals|see projects located in different sites|
+|*integration developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.*|
+|researcher|*achieve research goals*|see projects located in different sites|
 
 ## Workflows
 |As a…|in order to…|I need …|
 |---  |---         |---     |
-|informatician|start a workflow|to be able to read donor,sample, specimen and resource(file) information.|
+|informatician|*start a workflow*|to be able to read donor,sample, specimen and resource(file) information.|
 || contribute new files created by a workflow|to be able to write resource meta information and associate it with donor/sample/specimen.|
