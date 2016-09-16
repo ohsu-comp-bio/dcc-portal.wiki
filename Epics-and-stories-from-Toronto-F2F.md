@@ -20,19 +20,15 @@
 
 
 
-### Branding
-
-* As a CCC informatician, in order to support my internal customers, I need to be able to change logos, text and links from my instance.
-
 ### Security
 
-* As a CCC security administrator, in order to protect my project's data, I need to be specify what users have access to the data.
+* As a CCC security administrator, in order to protect my project's data, I need to be specify what users have access to the data.  This shall be administered and enforced by the existing and planned Access Control components.
 
 
 ### Workflows
 
-* As a CCC informatician, in order to start a workflow, I need to be able to read donor,sample, specimen and resource(file) information.
-* As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.
+* As a CCC informatician, in order to start a workflow, I need to be able to read donor,sample, specimen and resource(file) information.  This shall be accessible in a programmatic way.
+* As a CCC informatician, in order to contribute new files created by a workflow, I need to be able to write resource meta information and associate it with donor/sample/specimen.  This shall be accessible in a programmatic way.
 
 
 ### Federation
@@ -41,6 +37,10 @@
 
 
 ## STORIES
+
+### Branding
+
+* As a CCC informatician, in order to support my internal customers, I need to be able to change logos, text and links from my instance.
 
 ### Pipeline
 
