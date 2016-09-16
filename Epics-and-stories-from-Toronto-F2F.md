@@ -93,8 +93,9 @@ Verify portal API works with Intel AC system
 
 * _Context: assumptions inherit from Security_
 
-* As a CCC integration developer, in order to decide on design and implementation, I need a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.
-
+|As a…|in order to…|I need…|
+|---  |---         |---     |
+|*CCC integration developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need dispatching and aggregation and how sites will be discovered or registered.*|
 
 ```
 
