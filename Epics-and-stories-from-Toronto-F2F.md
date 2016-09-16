@@ -44,21 +44,16 @@
 
 ### Pipeline
 
-* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML individuals to DCC donors in the expected file format (tsv)
-
-* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML samples to DCC samples/specimens in the expected file format (tsv)
-
-* As a OHSU informatician, in order to prepare data for submission, I need to transform BAML VCF files to DCC SSM in the expected file format (SSM)
-
-* As a OHSU informatician, in order to create a release, I need a working instance of the dcc_release pipeline.
-
-* As a CCC technical stakeholder, in order align architecture(s), I need to evaluate the impact of the dcc_release pipeline.
-
-* As a CCC devops engineer, in order automate deployments, I need to evaluate the impact of the dcc_cm ansible tools.
-
-* As a CCC requirements engineer, in order to support future projects, I need to evaluate the impact of the dcc_import portal.
-
-* As a CCC technical stakeholder, in order align architecture(s), I need to evaluate the impact of the dcc_import portal.
+|As a…|in order to…|I need …|
+|---  |---         |---     |
+|informatician|prepare data for submission|to transform BAML individuals to DCC donors in the expected file format (tsv)|
+||prepare data for submission|to transform BAML samples to DCC samples/specimens in the expected file format (tsv)|
+||prepare data for submission|to transform BAML VCF files to DCC SSM in the expected file format (SSM)|
+||*create a release*|*a working instance of the dcc_release pipeline.*|
+|*technical stakeholder*|*align architecture(s)*|*to evaluate the impact of the dcc_release pipeline.*|
+|||*to evaluate the impact of the dcc_import portal*|
+|devops engineer|automate deployments|*to evaluate the impact of the dcc_cm ansible tools*|
+|*requirements engineer*|*support future projects*|*to evaluate the impact of the dcc_import portal.*|
 
 ```
 Initial source data transform (BAML tsv)
