@@ -40,7 +40,9 @@
 
 ### Branding
 
-* As a CCC informatician, in order to support my internal customers, I need to be able to change logos, text and links from my instance.
+|As a…|in order to…|I need …|
+|---  |---         |---     |
+|CCC informatician|support my internal customers|to be able to change logos, text and links from my instance.|
 
 ### Pipeline
 
