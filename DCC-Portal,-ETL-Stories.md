@@ -14,8 +14,8 @@
 ## Security
 |As a…|in order to…|I need …|
 |---  |---         |---     |
-|security developer|decide on design and implementation|a detailed specification of what API endpoints need authorization, filtering and redaction|
-||start implementation,|review and signoff from the intel AA team|
+|*security developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need authorization, filtering and redaction*|
+||*start implementation*|*review and signoff from the intel AA team*|
 ||deploy my implementation,|to ensure that my solution can be deployed and configured with the dcc-portal|
 
 ## Federation
