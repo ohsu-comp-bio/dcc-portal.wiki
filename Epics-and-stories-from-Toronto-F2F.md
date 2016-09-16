@@ -74,11 +74,12 @@ How to add new studies without starting over?
 
 * _Context: As discussed in Toronto, assumption is that we will proxy the [portal's API endpoints](http://docs.icgc.org/portal/api-endpoints/) as opposed to the as-is solution which proxies Elasticsearch_
 
-* As a CCC security developer, in order to decide on design and implementation, I need a detailed specification of what API endpoints need authorization, filtering and redaction.
+|As a…|in order to…|I need …|
+|---  |---         |---     |
+|*security developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need authorization, filtering and redaction*|
+||*start implementation*|*review and signoff from the Intel AA team*|
+||deploy my implementation|to ensure that my solution can be deployed and configured with the dcc-portal|
 
-* As a CCC security developer, in order to start implementation, I need review and signoff from the intel AA team.
-
-* As a CCC security developer, in order deploy my implementation, I need to ensure that my solution can be deployed and configured with the dcc-portal.
 
 ```
 Resolve any UX issues with filter injection (Project Codes)
