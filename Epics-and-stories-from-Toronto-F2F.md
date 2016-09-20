@@ -55,9 +55,9 @@
 ||create a release|a working instance of the dcc_release pipeline.|
 ||create a release|generate IDs for individuals, samples, specimens|
 |Platform Provider|specify use of dcc_release in production|to evaluate the impact of the dcc_release pipeline.|
-||specify use of dcc_import in production|to evaluate the impact of the dcc_import portal|
-|devops engineer|automate deployments|*to evaluate the impact of the dcc_cm ansible tools*|
-|*requirements engineer*|*support future projects*|*to evaluate the impact of the dcc_import portal.*|
+||specify use of dcc_submission in production|to evaluate the impact of the dcc_submission portal|
+|devops engineer|automate deployments across CCC sites.|to evaluate the impact of the dcc_cm ansible tools and integrate it into existing ansible scripts.|
+|requirements engineer|support future projects (e.g. pancreatic cancer)|to evaluate the impact of the dcc_submission portal.|
 
 ```
 Initial source data transform (BAML tsv)
