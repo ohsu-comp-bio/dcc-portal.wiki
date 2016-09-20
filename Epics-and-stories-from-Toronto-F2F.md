@@ -54,8 +54,8 @@
 ||prepare data for submission|to transform BAML VCF files to DCC SSM in the expected file formats (SSM)|
 ||create a release|a working instance of the dcc_release pipeline.|
 ||create a release|generate IDs for individuals, samples, specimens|
-|*technical stakeholder*|*align architecture(s)*|*to evaluate the impact of the dcc_release pipeline.*|
-|||*to evaluate the impact of the dcc_import portal*|
+|Platform Provider|specify use of dcc_release in production|to evaluate the impact of the dcc_release pipeline.|
+||specify use of dcc_import in production|to evaluate the impact of the dcc_import portal|
 |devops engineer|automate deployments|*to evaluate the impact of the dcc_cm ansible tools*|
 |*requirements engineer*|*support future projects*|*to evaluate the impact of the dcc_import portal.*|
 
