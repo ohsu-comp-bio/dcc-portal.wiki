@@ -79,8 +79,8 @@ How to add new studies without starting over?
 |As a…|in order to…|I need …|
 |---  |---         |---     |
 |Lab Manager|Protect my data|to specify who can access my data|
-|*security developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need authorization, filtering and redaction*|
-||*start implementation*|*review and signoff from the Intel AA team*|
+|security developer|decide on design and implementation|a detailed specification of what API endpoints need authorization, filtering and redaction|
+||start implementation|review and signoff from the Intel AA team|
 ||deploy my implementation|to ensure that my solution can be deployed and configured with the dcc-portal|
 
 
