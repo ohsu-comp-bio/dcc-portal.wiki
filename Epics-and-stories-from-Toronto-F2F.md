@@ -114,7 +114,7 @@ Aggregated data types (still open)
 
 |As a…|in order to…|I need …|
 |---  |---         |---     |
-|CCC informatician|*start a workflow*|to be able to read donor,sample, specimen and resource(file) information.|
+|Researcher|analyze data|to select donor,sample, specimen and resource(file) for analysis.|
 || contribute new files created by a workflow|to be able to write resource meta information and associate it with donor/sample/specimen.|
 
 # Notes
