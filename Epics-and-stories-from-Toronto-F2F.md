@@ -56,7 +56,7 @@
 ||create a release|generate IDs for individuals, samples, specimens|
 |Platform Provider|specify use of dcc_release in production|to evaluate the impact of the dcc_release pipeline.|
 ||specify use of dcc_submission in production|to evaluate the impact of the dcc_submission portal|
-|devops engineer|automate deployments across CCC sites.|to evaluate the impact of the dcc_cm ansible tools and integrate it into existing ansible scripts.|
+|devops engineer|automate deployments across CCC sites.|to evaluate the impact of the dcc_cm ansible tools and integrate them into existing ansible scripts.|
 |requirements engineer|support future projects (e.g. pancreatic cancer)|to evaluate the impact of the dcc_submission portal.|
 
 ```
@@ -78,6 +78,7 @@ How to add new studies without starting over?
 
 |As a…|in order to…|I need …|
 |---  |---         |---     |
+|Lab Manager|Protect my data|to specify who can access my data|
 |*security developer*|*decide on design and implementation*|*a detailed specification of what API endpoints need authorization, filtering and redaction*|
 ||*start implementation*|*review and signoff from the Intel AA team*|
 ||deploy my implementation|to ensure that my solution can be deployed and configured with the dcc-portal|
