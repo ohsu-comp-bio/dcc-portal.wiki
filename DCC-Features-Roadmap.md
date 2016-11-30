@@ -11,7 +11,7 @@ An ordered itemization of features in order of `value to cancer researchers`
 |  2 | Implement project security  |  Missing feature necessary for workflows and cohort discovery (currently mocked within the UI.  target `ohsu ldap` for authorization and authentication) |
 |  3 | Implement OHSU `data store`  |  While we have demonstrated loading and searching OHSU data, we have not demonstrated `access` to the BAML or other OHSU data (eg. downloading, workflow, BAM Stats,etc.) (aka `object store`) |
 |  4 | Load additional OHSU `projects`  |  Other projects (from CGD?) should be loaded to complement BAML  |
-|  5 | Integrate OHSU Kafka  | Minimize BMEG overlap by integrating event handling  |
+|  5 | Minimize BMEG overlap |  Integrate event handling. Leverage same infrastructure (OHSU Kafka)   |
 |  6 | Load all of OICR  |  Currently we've loaded only AML projects |
 
 
