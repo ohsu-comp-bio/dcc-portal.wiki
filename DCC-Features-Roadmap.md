@@ -5,7 +5,7 @@ An ordered itemization of features in order of `value to cancer researchers`
 |Order   |Description   |Comment   |
 |---|---|---|
 |  1 | Implement lightweight `add a file`  |  Missing feature necessary for workflows (includes ccc_client. limited to `repository` functionality.  `release` is out of scope) |
-|  2 | Implement project security  |  Missing feature necessary for workflows and cohort discovery (currently mocked within the UI) |
+|  2 | Implement project security  |  Missing feature necessary for workflows and cohort discovery (currently mocked within the UI.  target `ohsu ldap` for authorization and authentication) |
 |  3 | Implement OHSU `repository`  |  While we have demonstrated loading and searching OHSU data, we have not demonstrated access to the BAML data (eg. downloading, workflow, BAM Stats,etc.) |
 |  4 | Load all of OICR  |  Currently we've loaded only AML projects |
 |  5 | Integrate OHSU Kafka  | Minimize BMEG overlap by integrating event handling  |
