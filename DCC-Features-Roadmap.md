@@ -16,4 +16,6 @@ An ordered itemization of features in order of `value to cancer researchers`
 
 ### Next steps:  dependency mapping (cgd, ldap,etc) and estimation
 
-#### Assumption:  this dms effort is targeted at `exastack`.   How does this benefit ccc workflow users.
+### Blockers:  
+
+* This dms effort is targeted at `exastack`.   How does this benefit ccc workflow users?
