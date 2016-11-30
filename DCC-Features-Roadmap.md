@@ -2,6 +2,9 @@
 
 An ordered itemization of features in order of `value to cancer researchers`
 
+##### Note:  this does not dictate implementation order or level of effort.  Rather, it should represent a `shared understanding of what's important`
+
+
 |Order   |Description   |Comment   |
 |---|---|---|
 |  1 | Implement lightweight `add a file`  |  Missing feature necessary for workflows (includes ccc_client. limited to `repository` functionality.  `release` is out of scope) |
@@ -12,10 +15,12 @@ An ordered itemization of features in order of `value to cancer researchers`
 |  6 | Load all of OICR  |  Currently we've loaded only AML projects |
 
 
-### Note:  this does not dictate implementation order or level of effort.  Rather, it should represent a `shared understanding of what's important`
 
 ### Next steps:  dependency mapping (cgd, ldap,etc) and estimation
 
+### Assumption:  
+* This is an ohsu only effort
+
 ### Blockers:  
 
-* This dms effort is targeted at `exastack`.   How does this benefit ccc workflow users?
+* This dms effort is targeted at `exastack`.   How does this benefit ccc workflow users how will they integrate?
