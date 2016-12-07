@@ -24,4 +24,4 @@ An ordered itemization of features in order of `value to cancer researchers`
 ### Blockers:  
 
 * This dms effort is targeted at `exastack`.   How does this benefit ccc workflow users how will they integrate?
-* We need to move base cromwell onto exastack
+* We need to move base cromwell onto exastack as a minimum - perhaps kubernetes?
