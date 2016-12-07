@@ -16,7 +16,7 @@ An ordered itemization of features in order of `value to cancer researchers`
 
 
 
-### Next steps:  dependency mapping (cgd, ldap,etc) and estimation
+### Next steps:  dependency mapping (architecture diagram, cgd, ldap,etc) and estimation
 
 ### Assumption:  
 * This is an ohsu only effort
@@ -24,3 +24,4 @@ An ordered itemization of features in order of `value to cancer researchers`
 ### Blockers:  
 
 * This dms effort is targeted at `exastack`.   How does this benefit ccc workflow users how will they integrate?
+* We need to move base cromwell onto exastack
