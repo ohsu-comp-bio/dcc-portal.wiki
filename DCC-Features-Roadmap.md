@@ -14,6 +14,7 @@ An ordered itemization of features in order of `value to cancer researchers`
 |  4 | Common ETL with BMEG |  Integrate event handling. Leverage same infrastructure (OHSU Kafka)   |
 |  5 | Load additional OHSU `projects`  |  Other projects (from CGD?) should be loaded to complement BAML  |
 |  6 | Load all of OICR  |  Currently we've loaded only AML projects |
+|  7 | Federate dcc api  |  Implement federation layer above dcc-server |
 
 
 
