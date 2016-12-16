@@ -7,7 +7,7 @@ An ordered itemization of features in order of `value to cancer researchers`
 
 |Order   |Description   |Comment   |
 |---|---|---|
-|  0 | release ohsu.dcc   |  demo branded ohsu.dcc portal, with ohsu.ldap and refreshed data[baml, icgc] pancreatic data is _not_ in scope|
+|  0 | release ohsu.dcc   |  demo: 1)branded ohsu.dcc portal, 2) ohsu.ldap & user roles 3) refreshed data[baml, icgc] pancreatic data is _not_ in scope|
 |  1 | Implement lightweight `add a file`  |  Missing feature necessary for workflows (includes ccc_client. limited to `repository` functionality.  `release` is out of scope) |
 |  2 | Implement project security  |  Missing feature necessary for workflows and cohort discovery (currently mocked within the UI.  target `ohsu ldap` for authorization and authentication) |
 |  3 | Implement OHSU `data store`  |  While we have demonstrated loading and searching OHSU data, we have not demonstrated `access` to the BAML or other OHSU data (eg. downloading, workflow, BAM Stats,etc.) (aka `object store`) |
